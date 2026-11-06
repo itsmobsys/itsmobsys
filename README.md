@@ -1,6 +1,6 @@
 <!-- ========================= HEADER ========================= -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090f,45:111827,100:1e1b4b&text=itsmobsys&fontColor=ffffff&fontSize=68&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%20%E2%80%A2%20APIs%20%E2%80%A2%20Systems&descSize=19&descAlignY=60&animation=fadeIn" alt="itsmobsys" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090f,45:111827,100:1e1b4b&text=Dev&fontColor=ffffff&fontSize=68&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%20%E2%80%A2%20APIs%20%E2%80%A2%20Systems&descSize=19&descAlignY=60&animation=fadeIn" alt="itsmobsys" />
 
 <p align="center">
   <a href="https://github.com/itsmobsys">
